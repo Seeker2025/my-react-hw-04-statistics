@@ -8,4 +8,5 @@ export default defineConfig({
     apply: 'serve',
   },
   plugins: [react()],
+  base: '/my-react-hw-04-statistics/',
 })
