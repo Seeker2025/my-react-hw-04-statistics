@@ -52,7 +52,6 @@
 
 body {
   margin: 0;
-  
 }
 
 #root {
@@ -115,4 +114,5 @@ code {
 
 ul, ol, li{
   list-style-type: none;
+  padding: 0;
 }
